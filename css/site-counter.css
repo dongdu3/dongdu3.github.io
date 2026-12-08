@@ -1,0 +1,15 @@
+/* A quiet footer detail, matching the site's burgundy accents. */
+.site-footer .site-views {
+  font-size: .875rem;
+  line-height: 1.5;
+  margin-top: 8px;
+}
+.site-views-label { color: var(--muted); }
+.site-views-value {
+  margin-left: .4em;
+  color: var(--accent);
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
